@@ -16,9 +16,10 @@ export default function Home() {
       .catch(err => console.error("Error fetching data:", err));
   }, []);
 
-  const handleBeliWhatsApp = (namaBarang) => {
+  const handleBeliWhatsApp = (product) => {
     const noWA = "6281297439419";
-    const pesan = `Halo Kak, saya tertarik mau beli ${namaBarang}. Apakah barangnya masih ready?`;
+    const link = `https://rc-thrift-backend-production.up.railway.app/share/${product.id}`;
+    const pesan = `Halo Kak, saya tertarik mau beli ${product.name}. Apakah barangnya masih ready?\n\n${link}`;
     window.open(`https://wa.me/${noWA}?text=${encodeURIComponent(pesan)}`, '_blank');
   };
 

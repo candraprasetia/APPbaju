@@ -73,7 +73,7 @@ export default function ProductCard({ product, index = 0, onBuy }) {
               Rp {Number(product.price).toLocaleString('id-ID')}
             </div>
           </div>
-          <button onClick={() => onBuy && onBuy(product.name)} style={{ background: '#25D366', color: 'white', padding: '8px', border: 'none', borderRadius: '6px', cursor: 'pointer', display: 'flex', justifyContent: 'center', alignItems: 'center', gap: '6px', fontWeight: 'bold', fontSize: '12px', width: '100%' }}>
+          <button onClick={() => onBuy && onBuy(product)} style={{ background: '#25D366', color: 'white', padding: '8px', border: 'none', borderRadius: '6px', cursor: 'pointer', display: 'flex', justifyContent: 'center', alignItems: 'center', gap: '6px', fontWeight: 'bold', fontSize: '12px', width: '100%' }}>
             <MessageCircle size={14} /> Pesan
           </button>
         </div>
